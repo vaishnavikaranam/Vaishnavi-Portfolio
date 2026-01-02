@@ -1,0 +1,8 @@
+# Environment variables for the project (Vite)
+# Rename to .env if you intended the standard filename
+
+VITE_API_URL=
+VITE_APP_TITLE=PersonalPortfolio
+VITE_GOOGLE_ANALYTICS_ID=
+
+# Add more variables prefixed with VITE_ for Vite to expose them to the client
